@@ -5,7 +5,7 @@
 Add to your Gemfile:
 
 ```ruby
-gem 'pushpay'
+gem 'pushpay-ruby'
 ```
 
 Then run:
