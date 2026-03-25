@@ -17,7 +17,7 @@ bundle install
 Or install directly:
 
 ```bash
-gem install pushpay
+gem install pushpay-ruby
 ```
 
 ## Your First API Call
